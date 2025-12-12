@@ -93,12 +93,23 @@ npm run test:report    # Generate test report
 
 ## 🧪 Test Report
 
-Test reports are generated in `backend/test-reports/` directory.
+**Results**: ✅ **49/49 tests passing** | **96.63% code coverage**
 
-To generate a test report:
+View the full test report: [backend/test-reports/test-report.md](./backend/test-reports/test-report.md)
+
+### Summary
+| Test Suite | Tests | Status |
+|------------|-------|--------|
+| Authentication | 16 | ✅ Pass |
+| Sweets CRUD | 19 | ✅ Pass |
+| Inventory | 14 | ✅ Pass |
+| **Total** | **49** | **✅ All Pass** |
+
+To run tests locally:
 ```bash
 cd backend
-npm run test:report
+npm test               # Run all tests
+npm run test:coverage  # Run with coverage report
 ```
 
 ## 📸 Screenshots
@@ -106,13 +117,14 @@ npm run test:report
 ### Login Page
 ![Login Page](./screenshots/login.png)
 
-### Dashboard
-![Dashboard](./screenshots/dashboard.png)
+### Dashboard - Browse Sweets
+![Dashboard Browse](./screenshots/dashboard-browse.png)
+
+### Dashboard - Purchase & Stats
+![Dashboard Stats](./screenshots/dashboard-stats.png)
 
 ### Admin Panel
 ![Admin Panel](./screenshots/admin.png)
-
-*Note: Add actual screenshots after running the application*
 
 ## 🔐 Security Notes
 

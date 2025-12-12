@@ -26,12 +26,8 @@ npm-debug.log*
 
 # Test coverage
 coverage/
-test-reports/
 
 # Prisma
 *.db
 *.db-journal
 
-# Screenshots (keep placeholder)
-screenshots/*.png
-!screenshots/.gitkeep
